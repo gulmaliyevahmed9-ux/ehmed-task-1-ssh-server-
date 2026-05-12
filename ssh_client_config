@@ -1,0 +1,4 @@
+Host task1
+Hostname 127.0.0.1
+User root 
+IdentityFile ~/.ssh/id_rsa 
